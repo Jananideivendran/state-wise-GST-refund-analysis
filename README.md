@@ -53,6 +53,14 @@ The Power BI dashboard includes:
 - Tax component contribution analysis.
 - Top-performing states based on GST refunds.
 
+  ## Data modelling
+  -The dataset is provided in a single, denormalized table containing state-wise GST 
+components and refund details. 
+-Created a calendar table for yearly and monthly refund analysis.
+-Data modelling is **star schema** with one to many relationship using date is a key
+<img width="791" height="478" alt="Screenshot 2026-12-14 224931" src="https://github.com/user-attachments/assets/ed24827f-cbd1-4a10-ad67-6cedf406bc47" />
+
+
 ## 8. Key Insights
 The analysis identifies,
 - Maharashtra is the highest contributing state of GST refund values.
